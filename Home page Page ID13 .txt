@@ -481,6 +481,7 @@
   width: 100%;
   max-width: 600px;
   height: auto;
+  aspect-ratio: 3/2;
   margin: 0 auto;
   border-radius: 16px;
 }
@@ -1316,7 +1317,9 @@
   .le-home-v3 .le-learn,
   .le-home-v3 .le-method,
   .le-home-v3 .le-directory,
-  .le-home-v3 .le-narrowing-showcase {
+  .le-home-v3 .le-narrowing-showcase,
+  .le-home-v3 .le-strategy-hub,
+  .le-home-v3 .le-aio {
     padding-left: 18px;
     padding-right: 18px;
   }
@@ -1690,7 +1693,7 @@
 <div class="le-home-v3">
 
 <section class="le-section">
-    <div class="le-hero" aria-labelledby="le-home-v3-title">
+    <div class="le-hero" role="region" aria-labelledby="le-home-v3-title">
       <div class="le-hero-inner">
 
         <div class="le-hero-main">
@@ -1699,6 +1702,7 @@
               src="/images/lotto_expert_refined_transparent.png"
               alt="LottoExpert logo"
               loading="eager"
+              fetchpriority="high"
               decoding="async"
               width="280"
               height="110">
@@ -1853,7 +1857,7 @@
               src="https://www.lottoexpert.net/images/lottoexpert_narrowing_600px.png"
               alt="Illustration showing the LottoExpert narrowing method from broad analysis to more refined prediction paths"
               width="600"
-              height="auto"
+              height="400"
               loading="lazy">
           </div>
           <p class="le-narrowing-showcase-caption">
@@ -2426,7 +2430,7 @@
           <p class="le-tile-copy">Analyze AI predictions and number patterns for this newer multi-state game with results, archives, and supporting tools.</p>
           <div class="le-tile-actions">
             <a class="le-btn le-btn-dark" href="/picking-winning-numbers/artificial-intelligence/skai-lottery-prediction?gameId=145">SKAI Predictions</a>
-            <a class="le-btn le-btn-outline" href="https://lottoexpert.net/all-us-lotteries/results-analysis?st=in&stn=Indiana&gm=Millionaire%20for%20Life&gmCode=145">Results and Tools</a>
+            <a class="le-btn le-btn-outline" href="/all-us-lotteries/results-analysis?st=in&stn=Indiana&gm=Millionaire%20for%20Life&gmCode=145">Results and Tools</a>
           </div>
         </article>
 
@@ -2506,35 +2510,35 @@
           <span class="le-badge le-learn-badge">White Paper</span>
           <h3 class="le-title-md">AI White Paper</h3>
           <p class="le-copy">Read the deeper explanation behind LottoExpert's AI, statistics, and responsible methodology.</p>
-          <a class="le-link" href="/picking-winning-numbers/revolutionizing-lottery-predictions-ai-neural-networks-and-statistical-insights">Read More</a>
+          <a class="le-link" href="/picking-winning-numbers/revolutionizing-lottery-predictions-ai-neural-networks-and-statistical-insights" aria-label="Read the AI White Paper on LottoExpert's methodology">Read More</a>
         </article>
 
         <article class="le-panel le-learn-card">
           <span class="le-badge le-learn-badge">Settings</span>
           <h3 class="le-title-md">AI Settings Explorer</h3>
           <p class="le-copy">Understand the meaning of settings like recency, epochs, and model behavior in plain language.</p>
-          <a class="le-link" href="/ai-settings-explorer">Read More</a>
+          <a class="le-link" href="/ai-settings-explorer" aria-label="Read more about the AI Settings Explorer">Read More</a>
         </article>
 
         <article class="le-panel le-learn-card">
           <span class="le-badge le-learn-badge">Discipline</span>
           <h3 class="le-title-md">Play Smarter, Not Harder</h3>
           <p class="le-copy">A practical guide to using LottoExpert with more discipline, less noise, and better decision habits.</p>
-          <a class="le-link" href="/blog/play-smarter-not-harder">Read More</a>
+          <a class="le-link" href="/blog/play-smarter-not-harder" aria-label="Read: Play Smarter, Not Harder">Read More</a>
         </article>
 
         <article class="le-panel le-learn-card">
           <span class="le-badge le-learn-badge">Workflow</span>
           <h3 class="le-title-md">How to Use LottoExpert</h3>
           <p class="le-copy">See how results pages, SKAI, historical tools, and My LottoExpert fit together into one workflow.</p>
-          <a class="le-link" href="/blog/how-to-use-lottoexpert">Read More</a>
+          <a class="le-link" href="/blog/how-to-use-lottoexpert" aria-label="Read: How to Use LottoExpert">Read More</a>
         </article>
 
         <article class="le-panel le-learn-card">
           <span class="le-badge le-learn-badge">Strategy</span>
           <h3 class="le-title-md">Best Lottery Strategy</h3>
           <p class="le-copy">Start with the main strategy guide if you want to see how number selection, odds, wheeling systems, and structured lottery play fit together.</p>
-          <a class="le-link" href="/best-lottery-strategy">Read More</a>
+          <a class="le-link" href="/best-lottery-strategy" aria-label="Read the Best Lottery Strategy guide">Read More</a>
         </article>
       </div>
     </div>
@@ -2810,6 +2814,73 @@
 
     document.addEventListener('keydown', handleKeydown);
   })();
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.lottoexpert.net/#organization",
+        "name": "LottoExpert",
+        "url": "https://www.lottoexpert.net/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.lottoexpert.net/images/lotto_expert_refined_transparent.png",
+          "width": 280,
+          "height": 110
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.lottoexpert.net/#website",
+        "url": "https://www.lottoexpert.net/",
+        "name": "LottoExpert",
+        "publisher": {
+          "@id": "https://www.lottoexpert.net/#organization"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://www.lottoexpert.net/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What makes SKAI different from a simple lottery generator?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SKAI is designed to analyze patterns, structure, and changing lottery behavior rather than produce random combinations without context. The goal is to give users a more disciplined starting point for evaluation."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does LottoExpert guarantee winning numbers?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. LottoExpert is positioned as a truth-based lottery analysis platform. It aims to help users make more informed, better-organized decisions, but it does not claim certainty or guaranteed wins."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How should users use LottoExpert?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The intended workflow is to start with predictions, compare them with historical and supporting analysis, narrow stronger ideas, and track results over time inside My LottoExpert."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who is this platform for?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "LottoExpert is for users who want a more structured, analytical, and transparent approach to lottery number selection instead of relying only on instinct or random picks."
+            }
+          }
+        ]
+      }
+    ]
+  }
   </script>
 
 </div>
